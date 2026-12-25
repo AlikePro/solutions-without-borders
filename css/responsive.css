@@ -1,0 +1,138 @@
+/* Tablets, landscape phones, very narrow screens */
+@media (min-width: 700px) and (max-width: 1100px) and (min-height: 601px) {
+  h1 {
+    font-size: clamp(52px, 7.4vw, 72px);
+  }
+  .hero p {
+    font-size: 21px;
+  }
+  .hero .txt {
+    max-width: 76vw;
+  }
+  .hero .wrap {
+    padding-top: 72px;
+  }
+  .hero {
+    padding-bottom: clamp(545px, 72vw, 730px);
+  }
+  .land {
+    height: clamp(500px, 66vw, 680px);
+  }
+  .hero .bird {
+    width: clamp(330px, 48vw, 480px);
+    bottom: clamp(190px, 25vw, 250px);
+  }
+}
+@media (min-width: 560px) and (max-width: 1100px) and (max-height: 600px) {
+  .hero {
+    padding-bottom: 128px;
+  }
+  .land {
+    height: 32.5vw;
+  }
+  .land [data-k=".16"] {
+    display: none;
+  }
+  .hero .bird {
+    top: 16px;
+    bottom: auto;
+    right: 5vw;
+    width: min(36vw, 330px);
+  }
+  .hero .txt {
+    max-width: 50vw;
+  }
+  .hero .wrap {
+    padding-top: 26px;
+  }
+  h1 {
+    font-size: clamp(30px, 4.6vw, 42px);
+  }
+  .hero p {
+    margin-top: 12px;
+    font-size: 16px;
+  }
+  .cta {
+    margin-top: 16px;
+    gap: 10px;
+    flex-wrap: nowrap;
+  }
+  .when {
+    margin-top: 12px;
+  }
+  .hero .btn {
+    flex: none;
+    padding: 0 16px;
+    min-height: 46px;
+    font-size: 16px;
+  }
+  .when b {
+    font-size: 17px;
+  }
+  .when span {
+    font-size: 14px;
+    line-height: 1.35;
+    display: block;
+  }
+  .when b,
+  .when span {
+    white-space: nowrap;
+  }
+  nav.open {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 32px;
+  }
+  nav.open .btn {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 310px) {
+  .wrap {
+    padding-inline: 14px;
+  }
+  #menu span {
+    display: none;
+  }
+  h1 {
+    font-size: 33px;
+  }
+  h2 {
+    font-size: 28px;
+  }
+  .pod b {
+    font-size: 17px;
+  }
+  .pod span {
+    font-size: 14px;
+  }
+  .pod li {
+    padding-inline: 2px;
+  }
+  .spk.tba li {
+    grid-template-columns: 72px minmax(0, 1fr);
+    column-gap: 14px;
+  }
+  .spk.tba .pic {
+    height: 72px;
+    border-radius: 14px;
+  }
+  .spk h3 {
+    font-size: 19px;
+  }
+}
+@media (min-width: 560px) and (max-width: 740px) and (max-height: 600px) {
+  .hero .btn svg {
+    display: none;
+  }
+  .hero .btn {
+    padding: 0 12px;
+  }
+  .hero .bird {
+    width: 33vw;
+  }
+  .hero p {
+    font-size: 15px;
+    line-height: 1.45;
+  }
+}
